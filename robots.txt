@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /bonus.html
+Allow: /games.html
+Allow: /app.html
+Allow: /mirror.html
+Allow: /reviews.html
+Allow: /faq.html
+
+Disallow: /images/
+Disallow: /*?*
+
+Sitemap: https://lucky-bear-influential.pro/sitemap.xml
+
+Host: lucky-bear-influential.pro
